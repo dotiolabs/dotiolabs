@@ -17,6 +17,7 @@
     <img src="https://komarev.com/ghpvc/?username=dotiolabs&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
     <a href="mailto:justtsuraj87@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://wiredgeextention.netlify.app/"><img src="https://img.shields.io/badge/Website-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Website" /></a>
+    <a href="https://www.instagram.com/dotiolabs"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
     <a href="https://github.com/dotiolabs"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
 
@@ -43,15 +44,17 @@ motto: "Squeezing every millisecond of speed out of systems and workflows."
 
 ---
 
-### 🌟 Featured Project
+### 🌟 Featured Flagship Project
 
 <div align="center">
 
-| **[Wiredge – UI Compression Engine](https://github.com/dotiolabs/wiredge-extension)** |
+| **[Wiredge – AI Prompt Compressor & Context Manager](https://github.com/dotiolabs/wiredge-extension)** |
 | :--- |
-| An AI-powered browser tool that converts natural language UI descriptions into compact Domain Specific Languages (DSL). |
-| ⚡ **Generates React, Vue, HTML, and Tailwind CSS code with up to 80% fewer tokens** when prompting LLMs! |
-| [🌐 Live Landing Page](https://wiredgeextention.netlify.app/) • [📦 View Repository](https://github.com/dotiolabs/wiredge-extension) |
+| **Solve LLM token fatigue and eliminate context switching friction.** |
+| ⚡ **Up to 80% Token Reduction**: Compresses complex natural-language UI descriptions into compact DSLs. |
+| 🔄 **1-Click Model Switcher**: Seamlessly transfer conversations between **Claude**, **ChatGPT**, **Gemini**, and **Grok**. |
+| 🎨 **Native Code Generation**: Maps DSL representations directly into **React**, **Vue 3**, **HTML5**, and **Tailwind CSS**. |
+| [🌐 Visit Live Website](https://wiredgeextention.netlify.app/) • [📦 Explore Repository](https://github.com/dotiolabs/wiredge-extension) |
 
 </div>
 
@@ -71,25 +74,19 @@ motto: "Squeezing every millisecond of speed out of systems and workflows."
 
 ---
 
+### 🎯 Engineering Focus & 2026 Roadmap
+
+- ⚡ **AI Context Optimization**: Developing lightweight compilers to compress prompt payloads without losing architectural intent.
+- 🏎️ **High-Performance Developer Tooling**: Creating CLI workflows and utilities fine-tuned for Apple Silicon systems.
+- 🌐 **Modern Frontend Systems**: Building reactive, accessible web apps utilizing Next.js, Vite, and Tailwind CSS.
+
+---
+
 ### 📊 GitHub Activity & Streak
 
 <div align="center">
 
   <img src="https://streak-stats.demolab.com?user=dotiolabs&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="95%" />
-
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dotiolabs/dotiolabs/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dotiolabs/dotiolabs/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/dotiolabs/dotiolabs/output/github-contribution-grid-snake-dark.svg">
-  </picture>
 
 </div>
 
